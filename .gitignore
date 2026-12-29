@@ -1,0 +1,79 @@
+# Private backups and recovery files
+/local_backups/
+**/visuals_recovery_*/
+*.bak
+*.zip
+
+# Raw and restricted data
+/data/raw/
+/data/processed/
+**/*Microdata*
+**/*microdata*
+**/*Survey_Weight*
+
+# Power BI local files
+**/.pbi/
+*.pbix
+
+# Python temporary files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secrets*
+*password*
+
+# Temporary and system files
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
+.idea/
+
+# Portfolio exclusions
+/assets/backgrounds/Page01_Design_Reference.png
+/documentation/Page01_*_Visuals.json
+/documentation/PLFS_Structure_Audit.txt
+/documentation/PLFS_State_Benchmark_Audit.csv
+/documentation/PLFS_State_Discrepancy_Diagnostics.csv
+/notebooks/diagnose_state_discrepancies.py
+/notebooks/validate_plfs_benchmarks.py
+/notebooks/validate_state_benchmarks.py
+/notebooks/validate_statistical_reliability.py
+/sql/queries/
+/sql/schema/
+/sql/validation/
+/sql/views/
+**/DAXQueries/
+# Retain only essential portfolio documentation
+/documentation/*
+
+!/documentation/DATA_SOURCES.md
+!/documentation/KEY_FINDINGS.md
+!/documentation/METHODOLOGY.md
+!/documentation/Master_Data_Inventory.csv
+!/documentation/MySQL_Import_Audit.csv
+!/documentation/MSDE_Final_Reconciliation.csv
+!/documentation/MSDE_Historical_Reconciliation.csv
+# Intermediate Python inspection scripts
+/notebooks/inspect_*.py
+/notebooks/profile_plfs.py
+
+# Legacy PostgreSQL implementation
+/notebooks/build_analytical_views.py
+/notebooks/build_sql_import.py
+/notebooks/build_sql_quality_audit.py/assets/India_States.json
+
+# Final portfolio exclusions
+/assets/India_States.json
+/notebooks/build_sql_quality_audit.py
